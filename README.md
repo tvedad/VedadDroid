@@ -45,17 +45,19 @@
 ## ⚡ Installation
 
 ### 1. Clone the Repository:
-   
+```bash
    git clone https://github.com/Team-Vedad/VedadDroid.git
    cd VedadDroid
-
+```
    
 2. Install Dependencies:
+```bash
    pip install -r requirements.txt
-
+```
 3. Run VedadDroid:
+```bash
    python VedadDroid.py
-
+```
 🛠️ Usage
 Automating Rooting
 Select Root Emulator to download and install Magisk, patch the system image with rootAVD, and finalize root setup.
