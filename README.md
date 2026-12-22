@@ -124,7 +124,7 @@ Team Vedad Telegram:https://t.me/vedadX
 📜 License
 🔐 VedadDroid is licensed under the MIT License (LICENSE).
 
-<p align="center"> <em>Hack smart. Break hard. Stay Vedad.</em> </p> ```
+<p align="center"> <em>Break quietly. Exploit smartly. Stay Vedad.</em> </p> ```
 📄 LICENSE
 text
 MIT License
