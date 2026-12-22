@@ -86,7 +86,6 @@ Requires a rooted emulator with Frida server installed (via Configure Emulator �
 🔐 Pentesting Made Easy - Full Walkthrough
 VedadDroid 2.0 is tailored for mobile pentesters, automating the tedious setup of a rooted Android emulator and Burp Suite integration. Whether bypassing SSL pinning, defeating root detection, or injecting custom Frida scripts, VedadDroid simplifies the process so you can focus on finding vulnerabilities. The new UI adds a hacker vibe with colorful ASCII art, while Windows and Android Studio optimization ensures a seamless experience.
 
-https://img.youtube.com/vi/bDxgilaYcE8/maxresdefault.jpg
 
 🛡️ Troubleshooting
 Emulator Not Detected: Run adb devices to verify connection. Ensure Android Studio emulator is running (API 31, x86_64/arm64).
